@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us — Our Company</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f0f0f; /* black */
+      --card:#1a1a1a; /* dark gray */
+      --accent:#0b74ff; /* blue */
+      --muted:#9ca3af; /* light gray */
+      --glass: rgba(11,116,255,0.08);
+      --radius:16px;
+      --max-w:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg, var(--bg), #eef3fb 60%);
+      color:#0f1724;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+
+    .container{
+      max-width:var(--max-w);
+      margin:48px auto;
+      padding:32px;
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      margin-bottom:28px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      text-decoration:none;
+      color:inherit;
+    }
+
+    .logo{
+      width:56px;height:56px;border-radius:12px;background:var(--glass);display:grid;place-items:center;font-weight:800;color:var(--accent);
+      box-shadow:0 6px 18px rgba(12,74,135,0.08);
+    }
+
+    h1.page-title{font-size:28px;margin:0}
+
+    .lead{
+      color:var(--muted);
+      margin-top:8px;font-size:15px;
+    }
+
+    main{
+      display:grid;
+      grid-template-columns:1fr 380px;
+      gap:28px;
+      align-items:start;
+    }
+
+    /* Left column */
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow:0 8px 30px rgba(12,34,64,0.06);
+    }
+
+    .section{margin-bottom:22px}
+
+    .section h2{margin:0 0 10px 0;font-size:18px;color:#071133}
+    .section p{margin:0;color:var(--muted)}
+
+    .mission{
+      display:flex;gap:18px;align-items:flex-start
+    }
+    .mission .icon{
+      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#0066d6);color:white;display:grid;place-items:center;font-weight:700;box-shadow:0 8px 20px rgba(11,116,255,0.12)
+    }
+
+    .values{
+      display:flex;flex-wrap:wrap;gap:12px;margin-top:12px
+    }
+    .value{
+      background:#f8fafc;border-radius:10px;padding:10px 12px;border:1px solid rgba(12,34,64,0.04);min-width:140px
+    }
+    .value strong{display:block;color:#0b3a66}
+    .value span{font-size:13px;color:var(--muted)}
+
+    .stats{
+      display:flex;gap:18px;margin-top:18px;flex-wrap:wrap
+    }
+    .stat{background:linear-gradient(180deg,#fff,#fbfdff);padding:12px 16px;border-radius:12px;min-width:120px;box-shadow:0 6px 18px rgba(10,30,60,0.03)}
+    .stat .n{font-size:20px;font-weight:700;color:var(--accent)}
+    .stat .t{font-size:12px;color:var(--muted)}
+
+    /* Right column */
+    aside .partner{
+      display:flex;gap:12px;align-items:center;margin-bottom:14px
+    }
+    .partner img{width:64px;height:64px;border-radius:10px;object-fit:cover;border:1px solid rgba(12,34,64,0.05)}
+    .partner strong{display:block}
+    .partner small{color:var(--muted)}
+
+    .cta{margin-top:18px;padding:14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#0066d6);color:#fff;text-align:center;font-weight:700}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:980px){
+      main{grid-template-columns:1fr}
+      .container{padding:20px}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo">OG</div>
+        <div>
+          <div style="font-weight:700;letter-spacing:0.2px">OurGoods</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Quality & Affordability — Since partnership</div>
+        </div>
+      </a>
+      <div style="text-align:right">
+        <h1 class="page-title">About Us</h1>
+        <div class="lead">We are a partnership-built business delivering high-quality, affordable products to everyday people.</div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Left column -->
+      <section class="card">
+        <div class="section">
+          <h2>Who we are</h2>
+          <p>Founded as a trusted partnership, OurGoods began with a simple idea: combine complementary strengths to build a retail brand that puts customers first. Our partners bring experience in product sourcing, quality control, and customer care — and together we focus on offering thoughtfully selected products at fair prices.</p>
+        </div>
+
+        <div class="section">
+          <h2>Our mission</h2>
+          <div class="mission">
+            <div class="icon">M</div>
+            <div>
+              <p><strong>Deliver the best quality at affordable prices.</strong> We believe access to well-made products should not break the bank. Every product we offer is inspected and chosen to meet our standards for durability, value, and performance.</p>
+              <div class="values">
+                <div class="value"><strong>Quality</strong><span>Strict inspection & trusted suppliers</span></div>
+                <div class="value"><strong>Value</strong><span>Competitive pricing without compromise</span></div>
+                <div class="value"><strong>Trust</strong><span>Transparent policies & reliable service</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Our values</h2>
+          <p>Partnership is at the heart of our business — both within our founding team and with the communities we serve. We value honesty, accountability, and a hands-on approach to solving problems for our customers.</p>
+        </div>
+
+        <div class="section">
+          <h2>Where we focus</h2>
+          <p>We curate a selection of everyday essentials and lifestyle products — prioritizing items that make life easier and bring lasting value. Our categories include electronics accessories, home essentials, and personal care items.</p>
+          <div class="stats">
+            <div class="stat"><div class="n"></div><div class="t">Products curated</div></div>
+            <div class="stat"><div class="n"></div><div class="t">Customers served</div></div>
+            <div class="stat"><div class="n"></div><div class="t">Years of combined partner experience</div></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Message from the partners</h2>
+          <p style="color:var(--muted)">"Starting this business as partners allowed us to combine our strengths and stay focused on what matters: sourcing well-built products and treating customers fairly. Thank you for trusting us — we won't let you down."</p>
+        </div>
+      </section>
+
+      <!-- Right column / Aside -->
+      <aside>
+        <div class="card" style="text-align:center;padding:28px;">
+          <h3 style="margin:0;color:#071133">About Our Business</h3>
+          <p style="margin-top:10px;color:var(--muted);font-size:14px">
+            We are dedicated to providing high‑quality and affordable products.
+          </p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // simple CTA behavior — replace with actual link or modal
+    document.querySelectorAll('.cta').forEach(el=>{
+      el.addEventListener('click',()=>{
+        window.location.href = 'mailto:contact@ourgoods.example?subject=Partnership%20Inquiry';
+      })
+    })
+  </script>
+</body>
+</html>
